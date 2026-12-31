@@ -1,0 +1,21 @@
+{
+  "name": "KIM SERGEI — Студия оздоровительного массажа",
+  "short_name": "KIM SERGEI",
+  "description": "Оздоровительный и восстановительный массаж в Южной Корее. Бесплатный осмотр спины.",
+  "start_url": "/Sergey_Relief/",
+  "scope": "/Sergey_Relief/",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#1E5646",
+  "orientation": "portrait-primary",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/Sergey_Relief/images/avawebpwa.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle", "wellness"]
+}
