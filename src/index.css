@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@custom-variant theme-spa (&:is(.theme-spa *));
+
+@theme {
+  --color-cream: #f7f5f0;
+  --color-emerald-deep: #1e5646;
+  --color-gold-matte: #c8a252;
+  --color-spa-bg: #16221f;
+  --color-wax-burgundy: #6b2d3c;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.theme-day body,
+body.theme-day {
+  background: var(--color-cream);
+  color: #1a2e28;
+}
+
+.theme-spa body,
+body.theme-spa {
+  background: var(--color-spa-bg);
+  color: #e8ebe9;
+}
+
+@keyframes float-up-heart {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-48px) scale(1.2);
+  }
+}
+
+.animate-float-heart {
+  animation: float-up-heart 0.9s ease-out forwards;
+}
+
+@keyframes seal-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 2px rgba(200, 162, 82, 0.4));
+  }
+  50% {
+    filter: drop-shadow(0 0 8px rgba(200, 162, 82, 0.7));
+  }
+}
+
+.wax-seal {
+  animation: seal-glow 4s ease-in-out infinite;
+}
